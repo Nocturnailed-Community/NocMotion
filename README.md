@@ -74,7 +74,6 @@ void loop() {
 
 - **Creator:** [Muhammad Ikhwan Fathulloh](https://github.com/Muhammad-Ikhwan-Fathulloh)
 - **Maintainer:** [Nocturnailed Community](https://github.com/Nocturnailed-Community)
-- **Email:** ikhwan@nocturnailed.com
 
 ---
 
